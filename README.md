@@ -18,7 +18,6 @@ formatted Excel report and charts, with no manual steps required.
 
 ## Tech Stack
 
-- Python 3.10+
 - pandas and NumPy - data wrangling and analysis
 - SQLite - structured data repository and SQL querying
 - matplotlib - data visualisation
@@ -152,4 +151,3 @@ Each run takes roughly 2-3 seconds and writes all outputs to `reports/`.
 ---
 
 All data is synthetically generated for demonstration purposes only.
-No real American Express data is used.
