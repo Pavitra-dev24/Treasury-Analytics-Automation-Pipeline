@@ -133,21 +133,3 @@ Each run takes roughly 2-3 seconds and writes all outputs to `reports/`.
 | `run_[timestamp].log` | Full pipeline execution log |
 
 ---
-
-## How It Maps to the Role
-
-| JD Requirement | Implementation |
-|---|---|
-| Automation for data extraction, transformation, validation | 4-stage ETL in `etl_pipeline.py` |
-| Analyze large datasets, identify trends and anomalies | Z-score detection in `analyzer.py` |
-| Data repository, maintained and updated | SQLite with schema and indexes in `database.py` |
-| Monthly and quarterly summaries | Window-function SQL query and Excel output |
-| Spreadsheets and variance commentary | `report_generator.py` with auto-commentary |
-| SQL and Python | SQLite queries with CTEs and window functions |
-| Data visualisation tools | 3 matplotlib charts, Power BI compatible |
-| SDLC awareness | Modular design, config-driven, unit tested |
-| Finance concepts in a multinational setting | 5-entity treasury simulation with FX and instruments |
-
----
-
-All data is synthetically generated for demonstration purposes only.
